@@ -1,4 +1,4 @@
-# A* Interstate Route Finder (WA & OR only)
+# A* Interstate Route Finder (WA & OR)
 ###### *It's a bird! It's a plane! Oh, no, it's just a star.*
 
 This program uses an A* algorithm to find the best path between some major cities in the states of Washington and Oregon. Support for other states not in the Pacific Northwest is not currently planned, so consider moving to a place where our application can assist you.
