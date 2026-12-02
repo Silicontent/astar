@@ -7,7 +7,7 @@ This program uses an A* algorithm to find the best path between some major citie
 This program uses a Tkinter interface, which should come with your installation of Python. Other used packages used should also be included with Python or are included with the project.
 <br>
 <br>
-**To run the program, execute the main function in app.py.** The GUI should appear shortly afterwards. Use the dropdowns to selected a startpoint and endpoint, then press "Find Best Route" to begin the search.
+**To run the program, download all .py files and run the main function in app.py.** The GUI should appear shortly afterwards. Use the dropdowns to selected a startpoint and endpoint, then press "Find Best Route" to begin the search.
 
 ## Contributions
 * **brkwrk** (Brock) - GUI, searching, overall cool guy
