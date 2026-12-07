@@ -12,3 +12,7 @@ This program uses a Tkinter interface, which should come with your installation 
 ## Contributions
 * **brkwrk** (Brock) - GUI, searching, overall cool guy
 * **Silicontent** (Luke) - finding/connecting cities and roads, formatting, overall kinda weird looking guy
+
+## Notes
+Despite popular demand, I have not been able to get a map-like interface functional. As such, this issue will be pushed to the bottom of the priority list and not touched again. Please direct all complaints to the janitorial department so they can be disposed of accordingly.
+<br>*- Luke*
